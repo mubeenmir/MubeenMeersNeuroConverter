@@ -1,0 +1,8 @@
+yt-dlp
+customtkinter
+pyinstaller
+flask
+flask-cors
+pystray
+Pillow
+requests

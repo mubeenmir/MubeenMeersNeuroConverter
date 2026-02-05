@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <style>
+    body {
+      width: 220px;
+      padding: 10px;
+      font-family: 'Segoe UI', sans-serif;
+      font-size: 13px;
+    }
+
+    button {
+      width: 100%;
+      padding: 8px;
+      cursor: pointer;
+      background: #007bff;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+
+    button:hover {
+      background: #0056b3;
+    }
+
+    .settings-group {
+      margin-bottom: 15px;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 10px;
+    }
+
+    label {
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+      margin-bottom: 8px;
+      user-select: none;
+    }
+
+    input[type="checkbox"] {
+      margin-right: 8px;
+    }
+
+    h3 {
+      margin-top: 0;
+      color: #333;
+    }
+
+    .status-area {
+      margin-bottom: 10px;
+      font-size: 12px;
+      color: #666;
+    }
+  </style>
+</head>
+
+<body>
+  <h3>Converter Helper</h3>
+
+  <div class="settings-group">
+    <label title="Automatically send to converter when video reaches 90%">
+      <input type="checkbox" id="autoSend">
+      Auto-send after 90% played
+    </label>
+    <label title="Check against history to prevent downloading the same video twice">
+      <input type="checkbox" id="prevDupes">
+      Avoid Duplicates (History)
+    </label>
+    <label title="Skip if title contains 'Mashup'">
+      <input type="checkbox" id="skipMashups">
+      Skip Mashups
+    </label>
+    <label title="Skip if video is longer than 10 minutes">
+      <input type="checkbox" id="skipLong">
+      Skip Long Videos (>10m)
+    </label>
+    <div style="border-top: 1px solid #eee; margin-top: 5px; padding-top: 5px;">
+        <label title="Automatically click 'Skip Ad' when available">
+          <input type="checkbox" id="skipAds">
+          Auto Skip Ads
+        </label>
+    </div>
+  </div>
+
+  <div class="status-area">
+    Status: <span id="status">Checking...</span>
+  </div>
+  <button id="checkBtn">Check Connection</button>
+
+  <div style="margin-top: 15px; font-size: 11px; color: #888; text-align: center; border-top: 1px solid #eee; padding-top: 5px;">
+    Credits: Developed by Mubeen Meer
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>
